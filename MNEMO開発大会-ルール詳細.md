@@ -30,3 +30,9 @@
 2016-11-20 13:00 JST ～ 2016-11-20 21:30 JST
 
 [該当するIssueのリスト](https://github.com/tsg-ut/mnemo/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aclosed%20closed%3A2016-11-20T13%3A00%3A00%2B09%3A00..2016-11-20T21%3A30%3A00%2B09%3A00)
+
+# アドバイス
+
+* 修正したい問題にIssueが立っていない場合、**必ず**Issueを先に立てて、難易度の認定をもらってから作業してください。
+    * 「えっ、そんな機能いらないです⋯⋯」って言われても知らんぞ
+* その他、開発に必要な情報は[MNEMO開発の手引き](https://github.com/tsg-ut/mnemo/wiki/MNEMO%E9%96%8B%E7%99%BA%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D)を参照。
