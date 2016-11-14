@@ -25,6 +25,8 @@
 
 [該当するIssueのリスト](https://github.com/tsg-ut/mnemo/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aclosed%20closed%3A2016-08-10T00%3A00%3A00%2B09%3A00..2016-11-20T13%3A00%3A00%2B09%3A00)
 
+[ランキング](https://docs.google.com/spreadsheets/d/1WdKqnod4iklupcQH8eN7VNCtb-vnFnXKv8KKm4DHN40/edit?usp=sharing)
+
 ## 当日枠の開発期間
 
 2016-11-20 13:00 JST ～ 2016-11-20 21:30 JST
