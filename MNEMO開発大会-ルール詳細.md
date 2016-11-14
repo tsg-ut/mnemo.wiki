@@ -23,6 +23,10 @@
 
 2016-08-11 00:00 JST ～ 2016-11-20 13:00 JST
 
+[該当するIssueのリスト](https://github.com/tsg-ut/mnemo/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aclosed%20closed%3A2016-08-10T00%3A00%3A00%2B09%3A00..2016-11-20T13%3A00%3A00%2B09%3A00)
+
 ## 当日枠の開発期間
 
 2016-11-20 13:00 JST ～ 2016-11-20 21:30 JST
+
+[該当するIssueのリスト](https://github.com/tsg-ut/mnemo/issues?utf8=%E2%9C%93&q=is%3Aissue%20is%3Aclosed%20closed%3A2016-11-20T13%3A00%3A00%2B09%3A00..2016-11-20T21%3A30%3A00%2B09%3A00)
